@@ -99,13 +99,18 @@ To test your changes locally, you can run the project from IntelliJ or gradle.
   ```
   - Requires valid AWS credentials (take care: it will respect any credentials currently defined in your environmental variables, and fallback to your default AWS profile otherwise).
   - Requires `sam` CLI to be on your `$PATH`.
+- To run **unit tests**:
+  ```
+  ./gradlew test
+  ```
 - To run **GUI tests**:
   ```
   ./gradlew uiTestCore
   ```
   - To debug GUI tests,
     1. Start the IDE that will be debugged `./gradlew :jetbrains-core:runIdeForUiTests --debug-jvm`
-	2. In your running Intellij instance `Run -> Attach to process` attach to the ide test debug process.
+    2. In your running IntelliJ instance, select `Run -> Attach to Process` and attach to the IDE test debug process.
+    3. Set breakpoints in the test code or plugin source as needed.
     4. Run `./gradlew uiTestCore`. This will attach to the running debug IDE instance and run tests.
 
 ### Logging
