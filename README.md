@@ -49,6 +49,14 @@ going to **Plugins->Gear Icon->Manage Plugin Repositories** and adding the URL t
 ### From Source
 Please see [CONTRIBUTING](CONTRIBUTING.md#building-from-source) for instructions.
 
+## Getting Started
+
+Once installed, the AWS Toolkit can be accessed from the AWS Explorer tool window in your IDE. Here are some quick steps to get started:
+
+1. **Set up credentials** - Configure your AWS credentials via the AWS Explorer by selecting "Edit AWS Credential file(s)".
+2. **Select a region** - Choose the AWS region you want to work with from the region selector.
+3. **Explore services** - Browse available AWS services like Lambda, S3, CloudFormation, and more directly from your IDE.
+
 ## Features
 
 ### General
